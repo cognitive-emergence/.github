@@ -45,5 +45,5 @@ Research frameworks, protocol specifications, and applications retain their own 
 
 ## Contact
 
-- Email: [signal@humanjudgment.org](mailto:yuqiang@humanjudgment.org)
+- Email: [yuqiang@humanjudgment.org](mailto:yuqiang@humanjudgment.org)
 - Research questions, counterexamples, and implementation feedback: use Issues in the relevant repository.
